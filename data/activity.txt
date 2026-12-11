@@ -1,0 +1,99 @@
+1|landlord4|2026-11-21 16:14|Registered as landlord (waiting for verification)
+2|admin|2026-11-21 16:14|Signed in as Admin
+3|admin|2026-11-21 16:14|Landlord Verification
+4|admin|2026-11-21 16:14|Approved landlord landlord4
+5|admin|2026-11-21 16:14|Signed out
+6|landlord4|2026-11-21 16:14|Signed in as Landlord
+7|landlord4|2026-11-21 16:14|Boarding House Management
+8|landlord4|2026-11-21 16:15|Added boarding house J Lane
+9|landlord4|2026-11-21 16:15|Room Management
+10|landlord4|2026-11-21 16:20|Signed in as Landlord
+11|landlord4|2026-11-21 16:20|Room Management
+12|landlord4|2026-11-21 16:21|Added room 1-2 to J Lane
+13|landlord4|2026-11-21 16:21|Added room 4-5 to J Lane
+14|landlord4|2026-11-21 16:21|Added room 4-3 to J Lane
+15|landlord4|2026-11-21 16:22|My Caretakers
+16|landlord4|2026-11-21 16:22|Registered caretaker caretaker2
+17|landlord4|2026-11-21 16:23|Assigned caretaker caretaker2 to J Lane
+18|landlord4|2026-11-21 16:23|Signed out
+19|admin|2026-11-21 16:24|Signed in as Admin
+20|admin|2026-11-21 16:24|Boarding House Verification
+21|admin|2026-11-21 16:24|Approved listing J Lane
+22|admin|2026-11-21 16:24|Landlord Verification
+23|admin|2026-11-21 16:24|Boarding House Verification
+24|admin|2026-11-21 16:25|Dashboard
+25|admin|2026-11-21 16:25|Content Management
+26|admin|2026-11-21 16:26|Landlord Verification
+27|admin|2026-11-21 16:26|Approved landlord landlord3
+28|admin|2026-11-21 16:26|Boarding House Verification
+29|admin|2026-11-21 16:26|Approved listing Reyes Annex
+30|admin|2026-11-21 16:26|Signed out
+31|renter4|2026-11-21 16:28|Registered as renter
+32|renter4|2026-11-21 16:28|Signed in as Renter
+33|renter4|2026-11-21 16:28|Reserve a Room
+34|renter4|2026-11-21 16:29|Sent move-in payment of PHP 30,500 for reservation #4
+35|renter4|2026-11-21 16:29|Signed out
+36|landlord4|2026-11-21 16:29|Signed in as Landlord
+37|landlord4|2026-11-21 16:29|Reservation Management
+38|landlord4|2026-11-21 16:29|Recorded payment R-202611-001
+39|landlord4|2026-11-21 16:29|Approved reservation 4 (move-in total paid)
+40|landlord4|2026-11-21 16:29|Checked in renter4 to room 4-5 of J Lane
+41|landlord4|2026-11-21 16:29|Confirmed renter payment #1
+42|landlord4|2026-11-21 16:29|Signed out
+43|renter4|2026-11-21 16:29|Signed in as Renter
+44|renter4|2026-11-21 16:30|My Rent Dashboard
+45|renter4|2026-11-21 16:30|Reserve a Room
+46|renter4|2026-11-21 16:31|Signed out
+47|renter5|2026-11-21 16:31|Registered as renter
+48|renter5|2026-11-21 16:31|Signed in as Renter
+49|renter5|2026-11-21 16:31|Reserve a Room
+50|renter5|2026-11-21 16:32|Sent move-in payment of PHP 15,000 for reservation #5
+51|renter5|2026-11-21 16:32|Signed out
+52|caretaker2|2026-11-21 16:32|Signed in as Caretaker
+53|caretaker2|2026-11-21 16:32|Billing and Payments
+54|caretaker2|2026-11-21 16:33|Recorded payment R-202611-002
+55|caretaker2|2026-11-21 16:33|Approved reservation 5 (move-in total paid)
+56|caretaker2|2026-11-21 16:33|Checked in renter5 to room 4-3 of J Lane
+57|caretaker2|2026-11-21 16:33|Confirmed renter payment #2
+58|caretaker2|2026-11-21 16:33|Signed out
+59|renter5|2026-11-21 16:33|Signed in as Renter
+60|renter5|2026-11-21 16:33|Signed out
+61|renter6|2026-11-21 16:34|Registered as renter
+62|renter6|2026-11-21 16:34|Signed in as Renter
+63|renter6|2026-11-21 16:34|Reserve a Room
+64|renter6|2026-11-21 16:35|Sent move-in payment of PHP 15,000 for reservation #6
+65|renter6|2026-11-21 16:35|Signed out
+66|landlord4|2026-11-21 16:35|Signed in as Landlord
+67|landlord4|2026-11-21 16:35|Reservation Management
+68|landlord4|2026-11-21 16:35|Recorded payment R-202611-003
+69|landlord4|2026-11-21 16:35|Approved reservation 6 (move-in total paid)
+70|landlord4|2026-11-21 16:35|Checked in renter6 to room 4-3 of J Lane
+71|landlord4|2026-11-21 16:35|Confirmed renter payment #3
+72|landlord4|2026-11-21 16:35|Signed out
+73|admin|2026-11-21 16:36|Signed in as Admin
+74|admin|2026-11-21 16:36|User Management
+75|admin|2026-11-21 16:36|User Management
+76|admin|2026-11-21 16:36|Dashboard
+77|admin|2026-11-21 16:38|Reports and Logs
+78|admin|2026-11-21 16:39|Signed out
+79|renter4|2026-11-22 16:59|Signed in as Renter
+80|renter4|2026-11-22 16:59|Signed out
+81|renter3|2026-11-22 22:14|Signed in as Renter
+82|renter3|2026-11-22 22:14|Reserve a Room
+83|renter3|2026-11-22 22:15|Signed out
+84|renter4|2026-11-22 22:15|Signed in as Renter
+85|renter4|2026-11-22 22:15|Reserve a Room
+86|renter4|2026-11-22 22:15|Signed out
+87|renter4|2026-11-22 22:17|Signed in as Renter
+88|renter4|2026-11-22 22:17|Reserve a Room
+89|renter4|2026-11-22 22:17|Signed out
+90|renter7|2026-11-22 22:18|Registered as renter
+91|renter7|2026-11-22 22:18|Signed in as Renter
+93|admin|2026-11-23 04:16|Signed in as Admin
+94|admin|2026-11-23 04:16|Signed out
+95|admin|2026-12-02 14:07|Signed in as Admin
+96|admin|2026-12-02 14:07|Dashboard
+97|admin|2026-12-02 14:08|Signed out
+98|landlord4|2026-12-02 14:08|Signed in as Landlord
+99|landlord4|2026-12-02 14:08|Dashboard
+100|landlord4|2026-12-02 14:10|Reports

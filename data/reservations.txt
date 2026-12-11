@@ -1,0 +1,6 @@
+1|6|1|2026-10-07|2026-10-12|I am a UV student.|Checked In|Welcome!|2026-10-08
+2|7|4|2026-10-07|2026-10-12|Near CIT po ba?|Checked In|Yes, 5 minutes walk.|2026-10-08
+3|8|3|2026-11-20|2026-12-01|I work night shift. Is that okay?|Pending||
+4|11|8|2026-11-21|2026-11-21||Checked In|Approved after the move-in total was paid.|2026-11-21
+5|12|9|2026-11-21|2026-12-01||Checked In|Approved after the move-in total was paid.|2026-11-21
+6|13|9|2026-11-21|2026-12-02||Checked In|Approved after the move-in total was paid.|2026-11-21

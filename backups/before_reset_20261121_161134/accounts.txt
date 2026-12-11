@@ -1,0 +1,12 @@
+1|admin|admin123|Michelle Ann Natad|1|Female|09171234500|||Active|0|0|0|
+2|landlord1|land123|Maria Santos|2|Female|09171234501|||Active|0|0|0|
+3|landlord2|land123|Jose Reyes|2|Male|09171234502|||Active|0|0|0|
+4|landlord3|land123|Ana Dela Cruz|2|Female|09171234503|||Active|0|0|0|
+5|caretaker1|care123|Lito Bacalso|3|Male|09171234504|||Active|2|1|0|
+6|renter1|renter123|Carla Mae Uy|4|Female|09171234505|Student - UV|Linda Uy 09171230001|Active|0|0|1|2026-10-11
+7|renter2|renter123|Mark Anthony Lim|4|Male|09171234506|Student - CIT|Peter Lim 09171230002|Active|0|0|4|2026-10-11
+8|renter3|renter123|Jessa Villanueva|4|Female|09171234507|Worker - BPO, IT Park|Rosa Villanueva 09171230003|Active|0|0|0|
+9|renter4|renter123|Marian Roselle Acabo|4|Female|09079593931|Student - CIT|Marilou Acabo 09079593932|Active|0|0|1|2026-11-21
+10|landlord4|land123|Nine Powers Realty Corporation|2|Female|09123456111|||Active|0|0|0|
+11|caretaker2|care123|Jessie Singco|3|Female|09234567111|||Active|10|1|0|
+12|renter5|renter123|Miko Gian Natad|4|Male|09750043459|Student - CIT|Michael Natad 09353969125|Active|0|0|8|2026-11-21

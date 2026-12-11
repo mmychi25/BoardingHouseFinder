@@ -1,0 +1,5 @@
+1|Announcement|Welcome to the Cebu Boarding House Finder|Seekers can now reserve rooms and chat with landlords directly in the system.|2026-11-20
+2|Rule|Listing rules|Landlords must post true prices, rules and addresses. Fake or scam listings are removed.|2026-11-20
+3|Rule|Review rules|Reviews must be honest and respectful. Rude or fake reviews are deleted by the admin.|2026-11-20
+4|FAQ|How do I reserve a room?|Sign in as a seeker, choose Reserve a Room, pick the house and room, then wait for the approval notification.|2026-11-20
+5|FAQ|How do I pay?|Pay your landlord or caretaker in cash or GCash. They record it and your receipt appears in My Rent Dashboard.|2026-11-20
