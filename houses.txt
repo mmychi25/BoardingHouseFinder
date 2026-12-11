@@ -1,0 +1,5 @@
+1|2|5|Santos Ladies Dormitory|Lahug|near the barangay hall|UV|Female only|WiFi, Kitchen, CR, Laundry|CCTV, Gated, Curfew 10 PM|No visitors after 8 PM. No smoking. Keep the kitchen clean.|Approved||2026-09-22
+2|2|0|Santos Residences|Talamban|along the main road|USC|Mixed|WiFi, CR, Pets allowed|Gated, Visitor log book|Small pets only. Quiet hours from 10 PM.|Approved||2026-09-22
+3|3|0|Reyes Boarding House|Guadalupe|inside a subdivision|CIT|Male only|Kitchen, CR|CCTV, Security guard|No alcohol inside. Curfew 11 PM.|Approved||2026-09-22
+4|3|0|Reyes Annex|Sambag|beside a sari-sari store|CIT|Mixed|WiFi, Kitchen, CR, Aircon|CCTV|No smoking.|Approved||2026-11-21
+5|9|10|J Lane|Labangon|217 Jabonero|CIT|Mixed|WiFi, CR, Kitchen, Aircon, Bed|CCTV, Gated|No visitors allowed.|Approved||2026-11-21

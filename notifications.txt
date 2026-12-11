@@ -1,0 +1,51 @@
+1|8|2026-11-21 16:11|Maria Santos replied to your inquiry about Santos Residences.|1
+2|2|2026-11-21 16:11|New reservation request #3 from Jessa Villanueva for room A1 of Santos Residences.|0
+3|1|2026-11-21 16:11|New landlord registration: Ana Dela Cruz (landlord3) is waiting for verification.|1
+4|1|2026-11-21 16:11|New listing 'Reyes Annex' is waiting for verification.|1
+5|6|2026-11-21 16:11|Rent bill for this month is out. Check My Rent Dashboard.|0
+6|7|2026-11-21 16:11|OVERDUE: your Monthly Rent (October 2026) bill was due on 2026-11-11. Balance: PHP 2,200. Please pay your landlord or caretaker.|0
+7|8|2026-11-21 16:11|Reservation #3 for room A1 of Santos Residences: please pay the move-in total of PHP 7,400 (downpayment, advance deposit, security deposit) in Pay a Bill before you move in.|1
+8|2|2026-11-21 16:11|Move-in bills were added to reservation #3 (Jessa Villanueva, room A1 of Santos Residences). PHP 7,400 is left to pay before move-in.|0
+9|8|2026-11-21 16:13|Reminder: your Downpayment (Move-in) bill is due on 2026-11-24. Balance: PHP 1,000.|1
+10|8|2026-11-21 16:13|Reminder: your Advance Deposit (Move-in) bill is due on 2026-11-24. Balance: PHP 3,200.|1
+11|8|2026-11-21 16:13|Reminder: your Security Deposit (Move-in) bill is due on 2026-11-24. Balance: PHP 3,200.|1
+12|1|2026-11-21 16:14|New landlord registration: Nine Powers Realty Corporation (landlord4) is waiting for verification.|1
+13|9|2026-11-21 16:14|Your landlord account was approved. You can now add your boarding houses.|0
+14|1|2026-11-21 16:15|New listing 'J Lane' (House 5) from Nine Powers Realty Corporation is waiting for verification.|1
+15|10|2026-11-21 16:23|You are now the caretaker of J Lane.|0
+16|9|2026-11-21 16:24|Your listing 'J Lane' was approved and is now visible to renters.|0
+17|4|2026-11-21 16:26|Your landlord account was approved. You can now add your boarding houses.|0
+18|3|2026-11-21 16:26|Your listing 'Reyes Annex' was approved and is now visible to renters.|0
+19|11|2026-11-21 16:28|Welcome! Use Search Boarding Houses to find a room, then send a reservation request.|1
+20|9|2026-11-21 16:28|New reservation request #4 from Marian Roselle Acabo for room 4-5 of J Lane (move-in 2026-11-21).|0
+21|10|2026-11-21 16:28|New reservation request #4 from Marian Roselle Acabo for room 4-5 of J Lane (move-in 2026-11-21).|0
+22|11|2026-11-21 16:28|Reservation #4: pay the move-in total of PHP 30,500 on or before 2026-11-21. You move in once the landlord or caretaker confirms it.|1
+23|9|2026-11-21 16:29|Marian Roselle Acabo sent the move-in payment of PHP 30,500 (Cash) for reservation #4. Confirm it in Billing and Payments to check them in.|0
+24|10|2026-11-21 16:29|Marian Roselle Acabo sent the move-in payment of PHP 30,500 (Cash) for reservation #4. Confirm it in Billing and Payments to check them in.|0
+25|11|2026-11-21 16:29|Payment of PHP 30,500 received for Security Deposit (Move-in). Your receipt R-202611-001 is in My Rent Dashboard.|1
+26|10|2026-11-21 16:29|Nine Powers Realty Corporation recorded a payment of PHP 30,500 from Marian Roselle Acabo (R-202611-001).|0
+27|11|2026-11-21 16:29|You are now checked in to room 4-5 of J Lane. Welcome!|1
+28|12|2026-11-21 16:31|Welcome! Use Search Boarding Houses to find a room, then send a reservation request.|1
+29|9|2026-11-21 16:32|New reservation request #5 from Miko Gian Natad for room 4-3 of J Lane (move-in 2026-12-01).|0
+30|10|2026-11-21 16:32|New reservation request #5 from Miko Gian Natad for room 4-3 of J Lane (move-in 2026-12-01).|0
+31|12|2026-11-21 16:32|Reservation #5: pay the move-in total of PHP 15,000 on or before 2026-11-24. You move in once the landlord or caretaker confirms it.|1
+32|9|2026-11-21 16:32|Miko Gian Natad sent the move-in payment of PHP 15,000 (Cash) for reservation #5. Confirm it in Billing and Payments to check them in.|0
+33|10|2026-11-21 16:32|Miko Gian Natad sent the move-in payment of PHP 15,000 (Cash) for reservation #5. Confirm it in Billing and Payments to check them in.|0
+34|12|2026-11-21 16:33|Payment of PHP 15,000 received for Security Deposit (Move-in). Your receipt R-202611-002 is in My Rent Dashboard.|1
+35|9|2026-11-21 16:33|Jessie Singco recorded a payment of PHP 15,000 from Miko Gian Natad (R-202611-002).|0
+36|12|2026-11-21 16:33|You are now checked in to room 4-3 of J Lane. Welcome!|1
+37|13|2026-11-21 16:34|Welcome! Use Search Boarding Houses to find a room, then send a reservation request.|0
+38|9|2026-11-21 16:34|New reservation request #6 from Warren Lee for room 4-3 of J Lane (move-in 2026-12-02).|0
+39|10|2026-11-21 16:34|New reservation request #6 from Warren Lee for room 4-3 of J Lane (move-in 2026-12-02).|0
+40|13|2026-11-21 16:34|Reservation #6: pay the move-in total of PHP 15,000 on or before 2026-11-24. You move in once the landlord or caretaker confirms it.|0
+41|9|2026-11-21 16:35|Warren Lee sent the move-in payment of PHP 15,000 (GCash, ref 1234567890123) for reservation #6. Confirm it in Billing and Payments to check them in.|0
+42|10|2026-11-21 16:35|Warren Lee sent the move-in payment of PHP 15,000 (GCash, ref 1234567890123) for reservation #6. Confirm it in Billing and Payments to check them in.|0
+43|13|2026-11-21 16:35|Payment of PHP 15,000 received for Security Deposit (Move-in). Your receipt R-202611-003 is in My Rent Dashboard.|0
+44|10|2026-11-21 16:35|Nine Powers Realty Corporation recorded a payment of PHP 15,000 from Warren Lee (R-202611-003).|0
+45|13|2026-11-21 16:35|You are now checked in to room 4-3 of J Lane. Welcome!|0
+46|14|2026-11-22 22:18|Welcome! Use Search Boarding Houses to find a room, then send a reservation request.|0
+47|6|2026-11-23 04:02|Reminder: your Monthly Rent (November 2026) bill is due on 2026-11-26. Balance: PHP 2,500.|0
+48|6|2026-12-02 14:07|OVERDUE: your Monthly Rent (November 2026) bill was due on 2026-11-26. Balance: PHP 2,500. Please pay your landlord or caretaker.|0
+49|8|2026-12-02 14:07|OVERDUE: your Downpayment (Move-in) bill was due on 2026-11-24. Balance: PHP 1,000. Please pay your landlord or caretaker.|0
+50|8|2026-12-02 14:07|OVERDUE: your Advance Deposit (Move-in) bill was due on 2026-11-24. Balance: PHP 3,200. Please pay your landlord or caretaker.|0
+51|8|2026-12-02 14:07|OVERDUE: your Security Deposit (Move-in) bill was due on 2026-11-24. Balance: PHP 3,200. Please pay your landlord or caretaker.|0

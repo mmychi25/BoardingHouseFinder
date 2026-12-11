@@ -1,0 +1,2 @@
+1|Tenant Complaint|6|1|1|Plumbing (Tubig)|No water in the CR since this morning.|2026-11-19|Pending||
+2|Caretaker Report|5|1|0|Electrical (Ilaw)|Hallway light on the 2nd floor is busted.|2026-11-17|In Progress|Maria Santos: I will buy a new bulb.|2026-11-18

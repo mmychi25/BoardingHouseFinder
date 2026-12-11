@@ -1,0 +1,2 @@
+1|2|8|8|2026-11-20 09:15|Hi! Is the shared room still available? Are pets allowed?|1|1
+2|2|8|2|2026-11-20 10:02|Yes, there are slots left and small pets are allowed.|0|1
